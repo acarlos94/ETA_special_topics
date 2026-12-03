@@ -13,6 +13,7 @@ def before_scenario(context, scenario):
 
     context.driver = webdriver.Remote("http://127.0.0.1:4723", options=options)
     context.wait = WebDriverWait(context.driver, 10)
+    context.driver.update_settings({"waitForIdleTimeout": 500}) # Define o tempo de espera em milisegundos pela tela ociosa para executar a proxima acao
 
 
 def after_scenario(context, scenario):
