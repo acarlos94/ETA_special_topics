@@ -89,7 +89,7 @@ pip install -r requirements.txt
 - **Estado limpo:** a cada cenário o app é aberto com os dados limpos (`noReset=False`),
   simulando a primeira abertura, sem conta autenticada.
 - **Locators:** como o app não expõe `resource-id`, os elementos são localizados pelo
-  `content-desc`, via XPath. Todos ficam em `features/pages/locators.py`.
+  `content-desc`, via XPath. Todos ficam em `behave/features/pages/locators.py`.
 - **Digitação de cidade:** é necessário tocar no campo antes de digitar; sem o toque, o app
   não filtra a lista de sugestões.
 - **Desempenho:** `waitForIdleTimeout` é definido como 0 em `environment.py`, porque a tela
